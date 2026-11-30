@@ -5,7 +5,7 @@
 -- Set programs that you use
 local terminal    = "kitty"
 local fileManager = "nautilus"
-local menu = "rofi"
+local menu = "~/.dotfiles/rofi/launchers/type-6/launcher.sh"
 local chatgpt = "/opt/brave-bin/brave '--profile-directory=Profile 1' --app-id=cadlkienfkclaiaibeoongdcgmdikeeg"
 
 ---------------------
